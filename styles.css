@@ -231,15 +231,16 @@ nav {
 
 .galeria-grid {
   /*  APLICA CSS GRID AQUÍ  */
-  /* display: grid; */
-  /* grid-template-columns: repeat(4, 1fr); */
-  /* gap: 15px; */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
 
 .galeria-item {
   /* Contenidor de cada foto */
-  /* position: relative per l'overlay */
-  /* aspect-ratio: 1 / 1 per mantenir quadrats */
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
 }
 
 
@@ -249,17 +250,27 @@ nav {
 
 .galeria-item img {
   /* Estils de la imatge real (si n'hi ha) */
-  /* width: 100%; height: 100%; object-fit: cover; */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
 .placeholder {
   /* Estils del placeholder (emoji) si no hi ha imatge */
-  /* display: flex per centrar l'emoji */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 3rem;
+  background-color: var(--surface-color);
+  color: var(--primary-color);
 }
 
 .galeria-item:hover img {
   /* Efecte zoom en hover */
-  /* transform: scale(1.1); */
+  transform: scale(1.1);
 }
 
 
@@ -270,8 +281,8 @@ nav {
 
 .galeria-item.destacada {
   /* USA grid-column i grid-row */
-  /* grid-column: span 2; */
-  /* grid-row: span 2; */
+  grid-column: span 2;
+  grid-row: span 2;
 }
 
 /* Pots crear altres mides destacades */
@@ -287,35 +298,50 @@ nav {
    ============================================ */
 
 .galeria-overlay {
-  /* position: absolute per col·locar-lo sobre la foto */
-  /* top: 0; left: 0; width: 100%; height: 100%; */
-  /* background: rgba(0, 0, 0, 0.8); */
-
-  /* Usa display: flex per centrar el contingut */
-
-  /* opacity: 0 per defecte (ocult) */
-  /* transition per efecte suau */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: var(--secondary-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
 .galeria-item:hover .galeria-overlay {
-  /* opacity: 1 quan fas hover */
+  opacity: 1;
 }
 
 /* Contingut de l'overlay */
 .overlay-stats {
-  /* Usa display: flex per posar likes i comentaris en fila */
+  display: flex;
+gap: 16px;
+font-weight: bold;
 }
 
 .overlay-stat {
   /* Estils de cada stat (likes, comentaris) */
+  font-size: 1.1rem;
 }
 
 .overlay-description {
-  /* Descripció de la foto */
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 0 12px;
 }
 
 .overlay-category {
   /* Badge de categoria */
+  background-color: var(--accent-color);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
 }
 
 
@@ -385,10 +411,10 @@ footer {
 @media (max-width: 1200px) {
   .galeria-grid {
     /* Canvia a 3 columnes */
-    /* grid-template-columns: repeat(3, 1fr); */
+    grid-template-columns: repeat(3, 1fr);
   }
 
-  /* Ajusta les fotos destacades si cal */
+  
 }
 
 /* Tablet - 2 columnes */
@@ -434,8 +460,8 @@ footer {
 
   /* Galeria 2 columnes */
   .galeria-grid {
-    /* grid-template-columns: repeat(2, 1fr); */
-    /* gap: 10px; */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
   }
 
   /* Adapta les fotos destacades */
@@ -461,14 +487,14 @@ footer {
 
   /* Galeria 1 columna */
   .galeria-grid {
-    /* grid-template-columns: 1fr; */
+    grid-template-columns: 1fr;
   }
 
   /* Totes les fotos iguals (1x1) */
   .galeria-item.destacada,
   .galeria-item.destacada-gran {
-    /* grid-column: span 1; */
-    /* grid-row: span 1; */
+    grid-column: span 1;
+  grid-row: span 1;
   }
 
   /* Overlay sempre visible o activar amb :active en lloc de :hover */
