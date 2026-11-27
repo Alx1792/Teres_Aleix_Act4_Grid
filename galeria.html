@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramen Ramón - Galeria Instagram</title>
+
+    <!-- Google Fonts (mateix de les Act 2 i 3) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER AMB NAVEGACIÓ COPIEU EL VOSTRE-->
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/ramen.jpeg" alt="Ramen Ramón">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#plats">Plats</a></li>
+                <li><a href="#ambient">Ambient</a></li>
+                <li><a href="#equip">Equip</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION COPIEU EL VOSTRE -->
+    <section class="hero">
+        <h1>📷 La nostra galeria</h1>
+        <p>Descobreix els millors moments del nostre restaurant a través de les nostres fotos</p>
+    </section>
+
+    <!-- FILTRES DE CATEGORIA COPIEU EL VOSTRE -->
+    <section class="filters-section">
+        <div class="filters">
+            <button class="filter-btn active" data-category="tots">Tots</button>
+            <button class="filter-btn" data-category="plats">Plats</button>
+            <button class="filter-btn" data-category="ambient">Ambient</button>
+            <button class="filter-btn" data-category="equip">Equip</button>
+            <button class="filter-btn" data-category="events">Esdeveniments</button>
+        </div>
+    </section>
+
+    <!-- GALERIA PRINCIPAL AMB GRID -->
+    <section id="galeria" class="galeria-section">
+        <div class="galeria-grid">
+
+            <!-- FOTO 1 - DESTACADA 2x2 -->
+            <div class="galeria-item destacada" data-category="plats">
+                <img src="images/ramon-takeshi.jpg" alt="Ramen Takeshi">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 234</span>
+                        <span class="overlay-stat">💬 12</span>
+                    </div>
+                    <p class="overlay-description">Ramen Takeshi, la recepta del mestre japonès que li va ensenyar tot a en Ramón</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">🏠</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 189</span>
+                        <span class="overlay-stat">💬 8</span>
+                    </div>
+                    <p class="overlay-description">El menjador del Ramen Ramón, proper i tranquil</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 3 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/gyozes.webp" alt="Gyozes de Miravet">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 156</span>
+                        <span class="overlay-stat">💬 5</span>
+                    </div>
+                    <p class="overlay-description">Gyozes de Miravet, arrebossades a la planxa</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 4 -->
+            <div class="galeria-item" data-category="equip">
+                <div class="placeholder">👨‍🍳</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 203</span>
+                        <span class="overlay-stat">💬 15</span>
+                    </div>
+                    <p class="overlay-description">En Ramón, el nostre cuiner, que va aprendre el ramen al Japó</p>
+                    <span class="overlay-category">Equip</span>
+                </div>
+            </div>
+
+            <!-- FOTO 5 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/edamame.webp" alt="Edamame">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 178</span>
+                        <span class="overlay-stat">💬 9</span>
+                    </div>
+                    <p class="overlay-description">Edamame amb sal en escates, per començar</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 6 - DESTACADA 2x2 -->
+            <div class="galeria-item destacada" data-category="ambient">
+                <img src="images/ambient-local.webp" alt="Interior del Ramen Ramón">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 298</span>
+                        <span class="overlay-stat">💬 22</span>
+                    </div>
+                    <p class="overlay-description">El nostre local, a Miravet: pedra catalana i llums japonesos</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 7 -->
+            <div class="galeria-item" data-category="events">
+                <div class="placeholder">🎉</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 267</span>
+                        <span class="overlay-stat">💬 18</span>
+                    </div>
+                    <p class="overlay-description">Sopar d'amics amb ramen per a tothom</p>
+                    <span class="overlay-category">Esdeveniments</span>
+                </div>
+            </div>
+
+            <!-- FOTO 8 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/croquetes.webp" alt="Croquetes d'en Ramón">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 145</span>
+                        <span class="overlay-stat">💬 6</span>
+                    </div>
+                    <p class="overlay-description">Croquetes d'en Ramón, cremoses i cruixents</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 9 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">🍷</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 189</span>
+                        <span class="overlay-stat">💬 11</span>
+                    </div>
+                    <p class="overlay-description">Te verd i cervesa japonesa per acompanyar el ramen</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 10 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/ramen-miravet.jpg" alt="Ramen Miravet">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 132</span>
+                        <span class="overlay-stat">💬 4</span>
+                    </div>
+                    <p class="overlay-description">Ramen Miravet, un ramen amb caràcter català</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 11 -->
+            <div class="galeria-item" data-category="equip">
+                <div class="placeholder">👥</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 221</span>
+                        <span class="overlay-stat">💬 14</span>
+                    </div>
+                    <p class="overlay-description">L'equip de cuina preparant les comandes</p>
+                    <span class="overlay-category">Equip</span>
+                </div>
+            </div>
+
+            <!-- FOTO 12 - DESTACADA 2x2 -->
+            <div class="galeria-item destacada" data-category="plats">
+                <img src="images/gelat.webp" alt="Gelat de sèsam negre">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 312</span>
+                        <span class="overlay-stat">💬 25</span>
+                    </div>
+                    <p class="overlay-description">Gelat de sèsam negre amb un fil de mel, la postres estrella</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 13 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">💡</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 176</span>
+                        <span class="overlay-stat">💬 7</span>
+                    </div>
+                    <p class="overlay-description">La llum càlida del local, perfecta per a un bon bol de ramen</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 14 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/ramon-mamon.jpg" alt="Ramen Mamon">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 198</span>
+                        <span class="overlay-stat">💬 10</span>
+                    </div>
+                    <p class="overlay-description">Ramen Mamon, picant i potent, per als més atrevits</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 15 -->
+            <div class="galeria-item" data-category="events">
+                <div class="placeholder">🎊</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 245</span>
+                        <span class="overlay-stat">💬 19</span>
+                    </div>
+                    <p class="overlay-description">Celebració d'aniversari al Ramen Ramón</p>
+                    <span class="overlay-category">Esdeveniments</span>
+                </div>
+            </div>
+
+            <!-- FOTO 16 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/mochi.webp" alt="Mochi de te verd">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 167</span>
+                        <span class="overlay-stat">💬 8</span>
+                    </div>
+                    <p class="overlay-description">Mochi de te verd, farcits de crema de matcha</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 17 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">🪴</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 154</span>
+                        <span class="overlay-stat">💬 5</span>
+                    </div>
+                    <p class="overlay-description">Un racó amb plantes, al costat de la barra</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 18 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/ramen-yuki.webp" alt="Ramen Yuki">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 201</span>
+                        <span class="overlay-stat">💬 12</span>
+                    </div>
+                    <p class="overlay-description">Ramen Yuki, suau i vegetal, amb tofu i bolets shiitake</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 19 -->
+            <div class="galeria-item" data-category="equip">
+                <div class="placeholder">👨‍🍳</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 187</span>
+                        <span class="overlay-stat">💬 9</span>
+                    </div>
+                    <p class="overlay-description">En Ramón preparant el brou del ramen</p>
+                    <span class="overlay-category">Equip</span>
+                </div>
+            </div>
+
+            <!-- FOTO 20 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/dorayaki.webp" alt="Dorayaki">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 223</span>
+                        <span class="overlay-stat">💬 16</span>
+                    </div>
+                    <p class="overlay-description">Dorayaki farcit de mongeta vermella</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER COPIEU EL VOSTRE-->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2024 Ramen Ramón. Tots els drets reservats.</p>
+                <p>Adreça: Plaça Major, 2, 43747 Miravet, Tarragona</p>
+                <p>Tel: 665 856 664 | Email: info@ramenramon.cat</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><img src="images/instagram.svg" alt="Instagram"></a>
+                <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><img src="images/facebook.svg" alt="Facebook"></a>
+                <a href="#" class="social-link" aria-label="X" title="X"><img src="images/x.svg" alt="X"></a>
+                <a href="#" class="social-link" aria-label="TikTok" title="TikTok"><img src="images/tiktok.svg" alt="TikTok"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
