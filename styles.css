@@ -226,13 +226,16 @@ nav {
    ============================================ */
 
 .galeria-section {
-  /* Contenidor de la galeria */
+  padding: 40px 25px;
+  max-width: 100%;
+  margin: 0 auto;
 }
 
 .galeria-grid {
   /*  APLICA CSS GRID AQUÍ  */
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: dense;
   gap: 16px;
 }
 
@@ -407,18 +410,18 @@ footer {
    Adapta la galeria a diferents mides
    ============================================ */
 
-/* Desktop Mitjà - 3 columnes PODEU CANVIAR ELS TAMANYS DE LES MEDIA */
-@media (max-width: 1200px) {
+/* Tauleta: 2 columnes */
+@media (max-width: 1024px) {
   .galeria-grid {
-    /* Canvia a 3 columnes */
-    grid-template-columns: repeat(3, 1fr);
+    /* Passa a 2 columnes */
+    grid-template-columns: repeat(2, 1fr);
   }
 
   
 }
 
-/* Tablet - 2 columnes */
-@media (max-width: 768px) {
+/* Mòbil: 1 columna */
+@media (max-width: 767px) {
 
   /* Adapta la navegació */
   header {
@@ -458,15 +461,24 @@ footer {
     font-size: 1rem;
   }
 
-  /* Galeria 2 columnes */
+  /* Galeria d'1 columna */
   .galeria-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: 10px;
   }
 
   /* Adapta les fotos destacades */
   .galeria-item.destacada {
-    /* Mantén 2x2 o canvia a 1x1 si vols */
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  /* Overlay sempre visible, perquè al mòbil no hi ha ratolí */
+  .galeria-overlay {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.45);
+    justify-content: flex-end;
+    padding-bottom: 12px;
   }
 
   /* Footer responsive */
